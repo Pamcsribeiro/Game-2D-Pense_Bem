@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styleDoTrabalho2.css">
+    <title>Pense Bem</title>
+</head>
+
+<body>
+    <div class="jogo">
+        <div class="top-container">
+            <div class="controle-energia">
+
+                <button class="ligar" onclick="ligarJogo()">
+                    <img class="ligar" src="smile.svg" alt="Ligar" title="Ligar">
+                </button>
+
+                <button class="desligar" id = "desligar" onclick="desligarJogo()">
+                    <img class="desligar" src="tired.svg" alt="Desligar" title="Desligar">
+                </button>
+
+            </div>
+
+            <div class="controle-livro">
+                <button class="livro" title="Livro" onclick="digitarLivro()">Livro</button>
+            </div>
+
+            <div class="tela" id = "tela">
+                <form class="digita">
+                    <label for="texto"></label>
+                    <input class="fonte" type="text" id="texto" size="20" maxlength="3">
+                </form>
+            </div>
+
+        </div>
+
+        <p class="texto-on">Ligar</p>
+        <p class="texto-off">Desligar</p>
+        <p class="tentativas" id="tentativas">Pergunta | Tentativa | Pontos: </p>
+
+        <div class="container-interativo">
+            <div class="botoes-cores">
+                <button class="A" title="Vermelho" onclick="verificarResposta('A')"></button>
+                <button class="B" title="Amarelo" onclick="verificarResposta('B')"></button>
+                <button class="C" title="Azul" onclick="verificarResposta('C')"></button>
+                <button class="D" title="Verde" onclick="verificarResposta('D')"></button>
+            </div>
+            
+            <div class="teclado">
+                <div class="linha">
+                    <button class="num" id="num" title="5" onclick="selecionarNumero(5)">5</button>
+                    <button class="num" id="num" title="6" onclick="selecionarNumero(6)">6</button>
+                    <button class="num" id="num" title="7" onclick="selecionarNumero(7)">7</button>
+                    <button class="num" id="num" title="8" onclick="selecionarNumero(8)">8</button>
+                    <button class="num" id="num" title="9" onclick="selecionarNumero(9)">9</button>
+                </div>
+                <div class="linha">
+                    <button class="num" id="num" title="0" onclick="selecionarNumero(0)">0</button>
+                    <button class="num" id="num" title="1" onclick="selecionarNumero(1)">1</button>
+                    <button class="num" id="num" title="2" onclick="selecionarNumero(2)">2</button>
+                    <button class="num" id="num" title="3" onclick="selecionarNumero(3)">3</button>
+                    <button class="num" id="num" title="4" onclick="selecionarNumero(4)">4</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="botao-container">
+            <button class="confirmar" title="Enter" onclick="confirmarJogo()">Enter</button>
+            <button class="apagar" title="Delete" onclick="apagarDigitado()">Delete</button>
+        </div>
+
+        <p class="titulo">Pense Bem</p><p class="titulo-r">&reg;</p>
+
+    </div>
+
+    <script src="scriptDoTrabalho2.js"></script>
+    
+</body>
+</html>

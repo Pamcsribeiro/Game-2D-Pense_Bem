@@ -1,0 +1,250 @@
+html, body {
+  height: 100%; 
+  margin: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  margin: 0;
+  background-color: #f4f4f4;
+}
+
+.jogo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 850px;
+  height: 350px;
+  padding: 20px;
+  border: 2px solid black;
+  border-radius: 30px;
+  background-color: #d8d8d8;
+  box-shadow: 10px 14px 14px 10px rgba(82,82,82,0.5);
+  box-sizing: border-box;
+  position: relative;
+}
+
+.texto-on {
+  margin-left: -675px;
+  font-size: 14px;
+  margin-top: -5px;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+  color: #578dbe;
+  font-weight: bold;
+}
+
+.texto-off {
+  margin-left: -555px;
+  font-size: 14px;
+  margin-top: -34px;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+  color: #578dbe;
+  font-weight: bold;
+}
+
+.top-container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  margin-top: 5px;
+  position: relative;
+}
+
+.controle-energia {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-left: 40px;
+  margin-top: 8px;
+}
+
+.controle-livro {
+  height: 50px;
+  display: flex;
+  align-items: center;
+  margin-left: 5px;
+  margin-top: 8px;
+}
+
+.tela {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 200px;
+  margin-right: 350px;
+}
+
+.ligar, .desligar {
+  width: 50px;
+  height: 50px;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ligar {
+  background-color: #fff;
+}
+
+.desligar {
+  background-color: #fff;
+}
+
+.fonte {
+  width: 200px;
+  height: 50px;
+  color: #2efa00;
+  background-color: #000;
+  border: 3px solid gray;
+  font-size: 50px;  
+  text-align: center;
+  margin-left: 10px;
+  margin-top: 10px;
+  font-family: 'Courier New';
+}
+
+.titulo {
+  position: absolute;
+  right: 90px;
+  top: 20px;
+  font-size: 40px;
+  font-weight: bold;
+  color: #578dbe;
+  text-align: center;
+  font-family: 'Courier New';
+}
+
+.titulo-r {
+  position: absolute;
+  right: 75px;
+  top: 20px;
+  font-size: 25px;
+  font-weight: bold;
+  color: #578dbe;
+  text-align: center;
+}
+
+.tentativas {
+  text-align: center;
+  font-size: 14px;
+  margin-top: -30px;
+  margin-left: -85px;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+
+.container-interativo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 10px;
+}
+
+.botoes-cores {
+  display: flex;
+  gap: 10px;
+}
+
+.botoes-cores button {
+  width: 100px;
+  height: 150px;
+  border-radius: 10px;
+  border: 2px solid black;
+  cursor: pointer;
+}
+
+.A { background-color: red; }
+.B { background-color: yellow; }
+.C { background-color: #028efd; }
+.D { background-color: #1be280; }
+
+.teclado {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  margin-top: -44px;
+}
+
+.linha {
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+}
+
+.teclado button {
+  width: 50px;
+  height: 50px;
+  font-size: 25px;
+  text-align: center;
+  border: 2px solid black;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: white;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+
+.botao-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.livro {
+  width: 60px;
+  height: 50px;
+  font-size: 16px;
+  font-weight: bold;
+  border: 2px solid #000;
+  background-color: white;
+  color: #489ced;
+  cursor: pointer;
+  text-align: center;
+  border-radius: 5px;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+
+.confirmar {
+  width: 160px;
+  height: 35px;
+  font-size: 16px;
+  font-weight: bold;
+  border: 2px solid black;
+  background-color: white;
+  color: #489ced;
+  cursor: pointer;
+  text-align: center;
+  border-radius: 5px;
+  margin-left: 350px;
+  margin-top: -50px;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+
+.apagar{
+  width: 105px;
+  height: 35px;
+  font-size: 16px;
+  font-weight: bold;
+  border: 2px solid black;
+  background-color: white;
+  color: #489ced;
+  cursor: pointer;
+  text-align: center;
+  border-radius: 5px;
+  margin-left: 623px;
+  margin-top: -45px;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
